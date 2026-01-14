@@ -6,7 +6,7 @@ title: Portfolio | seeudev
 <div class="content-container">
 <h2>Projects</h2>
 
-Here are some of the projects I've worked on.
+Here are some of the coding projects I've worked on.
 
 {% set projects = collections.project | reverse %} {# Get all items tagged 'project', reverse sort by date #}
 

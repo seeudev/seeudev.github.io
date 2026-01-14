@@ -1,0 +1,77 @@
+---
+layout: layout.njk
+---
+
+<div class="content-container">
+
+<div class="back-nav">
+  <a href="javascript:history.back()" class="back-button">← Back</a>
+</div>
+
+<article class="video-full">
+
+  <h1>{{ title }}</h1>
+
+  {% if videoUrl %}
+  <div class="video-embed">
+    {% if videoUrl.includes('youtube.com') or videoUrl.includes('youtu.be') %}
+      {# Extract YouTube video ID and create embed #}
+      {% set videoId = videoUrl.split('v=')[1] or videoUrl.split('youtu.be/')[1] %}
+      {% if videoId %}
+        {% set videoId = videoId.split('&')[0] %}
+        <iframe 
+          src="https://www.youtube.com/embed/{{ videoId }}" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      {% endif %}
+    {% elif videoUrl.includes('vimeo.com') %}
+      {# Extract Vimeo video ID and create embed #}
+      {% set videoId = videoUrl.split('vimeo.com/')[1] %}
+      {% if videoId %}
+        <iframe 
+          src="https://player.vimeo.com/video/{{ videoId }}" 
+          frameborder="0" 
+          allow="autoplay; fullscreen; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      {% endif %}
+    {% else %}
+      {# Direct video file #}
+      <video controls>
+        <source src="{{ videoUrl }}" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  <div class="video-meta">
+    {% if videoType %}
+    <p><strong>Type:</strong> {{ videoType }}</p>
+    {% endif %}
+
+    {% if duration %}
+    <p><strong>Duration:</strong> {{ duration }}</p>
+    {% endif %}
+
+    {% if tools and tools.length > 0 %}
+    <p>
+      <strong>Tools:</strong>
+      {% for tool in tools %}
+        {{ tool }}{% if not loop.last %}, {% endif %}
+      {% endfor %}
+    </p>
+    {% endif %}
+  </div>
+
+  <hr>
+
+  <div class="video-content">
+    {{ content | safe }}
+  </div>
+
+</article>
+
+</div>
