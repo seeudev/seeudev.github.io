@@ -10,8 +10,8 @@ image: /images/001-post-image.jpg # Path to blog image
 
 ## Welcome to my Website!
 
-Hello there! This is my first time really keeping a log or journal like this. I plan to document things from my software development journey, personal life experiences, travels, and pretty much anything else I feel like talking about and sharing.
-<br>
-This website will also be where I showcase my portfolio, covering both programming and video editing. Honestly, other social media platforms aren't really my thing, so I prefer this kind of devlog or journal style. It feels like creating my own little corner on the vast internet where I can share my thoughts.
-<br>
-So, whether you're a potential client or just passing through, you're welcome here! Stick around if you want to learn more, or if you just want to pick up some specific info, that's cool too – I'm happy to share what I've learned along the way.
+Hello there! This is my first time really keeping a log or journal like this. I plan to document things from my professional and real life experiences. Pretty much anything I feel like talking about here and worth sharing.
+
+This website will also be my portfolio showcase for IT development and some freelance work I do. I like to write alot, which will be messy, and I will be using AI to proofread and edit my writing content for the blog, but it will be mostly just correcting grammar and making it readable. But I will try to make it as authentic as possible with by writing it all by myself. I also prefer this kind of logging, as it's all found in the website, and you can learn all about what I think and what I actually want to share out here.
+
+Stick around. I will be sharing mostly what I do and just overall just write about my experiences and what I think. It will be mostly about software, video editing, some gaming, and personal things. See you!

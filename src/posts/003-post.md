@@ -9,30 +9,23 @@ image: /images/003-post-image.jpg # Path to blog image
 ---
 
 ## The School Year is finally over!
-The school year is officially a wrap, and honestly, the last month felt like a marathon sprint to the finish line. While there are still a few tiny loose ends to tie up, nothing worth rambling about here.
-<br>
-<br>
-It all kicked off with the frantic final push for our Object-Oriented Programming 2 project: EquinoxGame. Picture this: a space invader-esque game built from scratch in Java using Swing. Now, this was supposed to be a semester-long endeavor, but naturally, we decided to kick things into high gear a mere two weeks before the deadline. Cue the epic crunch time, fueled by copious amounts of caffeine and sheer willpower.
-<br>
-<br>
-The presentation was a blur of showcasing our game and bracing ourselves for the professor's grilling on our codebase's OOP compliance. We weren't shy about admitting we leaned on an online tutorial as a starting point and had some serious AI assistance to implement those extra features and meet the professor's requirements. Honestly, considering the time crunch – we were the first to present, leaving our classmates with precious extra days to polish their code and assets – I'd say we did pretty darn well to pass. Could it have been smoother with better planning and an earlier start? Absolutely. But hey, hindsight is 20/20, right?
-<br>
-<br>
-Barely catching our breath, we plunged into pre-final examinations across all subjects. Then, a glorious pause – the nationwide Holy Week holidays in mid-April offered a much-needed week of rest before the real storm of projects hit.
-<br>
-<br>
-And boy, did they hit. The RescueMe app stands out as a particularly noteworthy beast – another semester-long project. I teamed up with a partner, who mostly spearheaded the initial concept. We dabbled with the idea of GitHub collaboration, mostly brainstorming features. However, we ended up with two distinct versions of the app, making a merge feel like defusing a bomb. As the deadline loomed, we attempted a merge (or rather, he attempted to merge my codebase into his with limited success). In the end, we decided to build upon my codebase, with me taking the programming lead and, you guessed it, leaning heavily on AI assistance to make up for lost time.
-<br>
-<br>
-My trusty companions during this coding sprint? Cursor, seamlessly integrated with GitHub Copilot within Android Studio, to develop our Kotlin Android app. While I won't bore you with the nitty-gritty of the codebase, I can proudly say it's a fully functional app boasting Firebase integration for authentication and a real-time database. We even tapped into APIs to fetch news and used the real-time database to populate lists within the app. Pretty slick, if I do say so myself.
-<br>
-<br>
-Once the codebase was locked down and the APK was ready for an Android phone, it was evaluation time. Our professor required us to have two other professors assess our app. Thankfully, their feedback was overwhelmingly positive, showering us with valuable insights and reviews. One of the evaluators, with first-aid training, even offered incredibly relevant ideas and critiques for our app's purpose.
-<br>
-<br>
-With that hurdle cleared, the dreaded final exams still loomed. By this point, exhaustion was my constant companion, but somehow, I managed to push through, conquer the exams, and wrap up the remaining projects. And that brings us to now – me, tapping away at my blog, reflecting on the absolute rollercoaster of a month. It was a whirlwind of everything, but honestly, I'm walking away with a ton of new knowledge and the satisfaction of crossing everything off the to-do list.
-<br>
-<br>
-Now, bring on summer vacation! My plans involve embracing productivity, dusting off my bicycle for some long rides, and maybe even channeling my inner Stardew Valley farmer in the province. Until then, see you all next time!
+
+The school year is officially done! Honestly, the last month was a very tiring but tiring in a good way, and there are still some few tiny loose ends to tie up, but nothing worth rambling about here.
+
+First was a dedicated two-week-long sprint for our Object-Oriented Programming 2 project: Equinox. A space-invader game built from scratch in Java using Swing. This was supposed to be a semester-long project where we give out updates to the teacher on our progress. But actual development of the finished product we presented was done two weeks before the deadline.
+
+The presentation was, I think, okay to me. We were asked if our codebase had OOP elements and were grilled for actual functions and concepts used and where they were implemented. We weren't shy about admitting we leaned on an online tutorial as a starting point and heavily used AI to implement extra features we wanted. Considering the time we had and that we were the first to be picked to present while our classmates had extra precious days to polish their codebase and assets, I'd say we did pretty good to pass. It could've been smoother with better planning and an earlier start, though, but I'm pretty satisfied with the result.
+
+Pre-finals also came along across all courses I enrolled. Then, a nationwide Holy Week holiday in mid-April offered a much-needed breathing room I needed before the dreaded finals weeks or month.
+
+Finals came, and one of our projects: RescueMe stands out. A semester long project as well in Mobile Development. The class was paired up and I remember being absent for the 1st day so the concept of the app was lead by my pair who was present at the time. We tried collaborating on github but we ended up having 2 different versions of the app at the time of development and merging felt like a hassle honestly so we just went with my version. The app was heavily assisted by AI as well and I took on the lead as I implemented most of the app features.
+
+I used Cursor seamless integrated with GitHub Copilot within Android Studio. Language was Kotlin and I'd say I didn't really fully understand that language even when we were diving into it in class. But the app we built was a fully functioning app with Firebase integration for authentication and a real-time database. We even had APIs to fetch news and used the database to populate lists in the app. It's pretty good I would say.
+
+Once the codebase was up to our standards and was finished we built it or packaged it to an APK, an installable for android devices for the actual app and installed it in our phones for evaluation. Our professor required us to have two other professors or teachers in the university campus assess our app. Thankfully the teachers we approached gave us good feedback and valuable insights. One of the evaluators, with first-aid training, even offered relevant ideas and constructive criticism to help improve our app.
+
+With those projects done, the dreaded final exams are still coming. At this point I was already exhausted but somehow managed to push through and conquer the exams and wrap up remaining projects and activities from each courses. That brings us to know, me typing away at my blog reflecting on this month. It was exhausting but honestly I learned a lot and I'm happy to complete everything I set out to do.
+
+Summer is coming up next and my plans involve finding a freelance gig or maybe finally riding my bike again for some long rides and maybe even back to farming in the province. That's all for now see you!
 
 

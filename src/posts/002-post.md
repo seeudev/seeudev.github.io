@@ -10,8 +10,8 @@ image: /images/002-post-image.jpg # Path to blog image
 
 ## Finals month
 
-Hello there! Just a quick update: it's been a busy month for me. I've been caught up playing a fun game called Fire Emblem: Three Houses, which has taken some time away from my final projects. 
-<br>
-As the semester wraps up, I'm focused on completing the projects we started earlier, and I’m excited to showcase what we've done. Many of these projects have been assisted by AI, especially with the recent advancements in AI and LLMs. Interestingly, the process of creating this website was largely AI-assisted using Gemini Code Assist and Gemini Advanced, which I accessed through a month-long free trial.
-<br>
-My trial ends on the 27th, and I hope to make the most of it to finish all my required projects for the semester. That's all for this log, and I'll update you soon!
+Hello there! Just a quick update: it's been a busy month for me. I've been caught up playing a fun game, a jrpg called Fire Emblem: Three Houses, which has taken some time away from me finishing my schoolworks.
+
+As the semester wraps up, I'm focused on completing the projects now, and I'm excited to showcase the actual finished project. Many of these projects are AI assisted, especially with the recent advancements with agentic workflows and better models. Interestingly, the website creation process for my website was AI assisted as well, using Gemini Code Assist in VS Code, which I got a month long free trial for.
+
+Trial ends at the end of the month, so I hope to make the most of it to finish all my requirements for the semester. That's all for this log. See you!
